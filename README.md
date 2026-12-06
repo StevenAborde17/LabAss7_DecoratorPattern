@@ -13,3 +13,6 @@ Develop a decorator pattern approach that will implement the given UML diagram:
 
 # UML Diagram:
 <img width="1040" height="685" alt="image" src="https://github.com/user-attachments/assets/381e0a1a-2c88-4c47-b741-9e383ff8faf3" />
+
+# Output:
+<img width="482" height="505" alt="image" src="https://github.com/user-attachments/assets/eaf99996-7e33-475c-83ba-e5cbbdca3df3" />
